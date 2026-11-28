@@ -18,7 +18,7 @@ export default function SiteFooter() {
                 rel="noopener noreferrer"
                 className="text-small text-lmPrimary underline decoration-lmFadedText underline-offset-4 decoration-1 hover:text-lmAccentInk hover:decoration-2 dark:text-dmPrimary dark:decoration-dmFadedText dark:hover:text-dmAccentInk"
               >
-                {link.label} ↗
+                {link.label + ' ↗\uFE0E'} 
               </a>
             </li>
           ))}

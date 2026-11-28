@@ -98,7 +98,7 @@ export default function SiteHeader() {
                   rel="noopener noreferrer"
                   className="text-subtitle text-lmPrimary underline decoration-lmFadedText underline-offset-4 dark:text-dmPrimary dark:decoration-dmFadedText"
                 >
-                  {link.label} ↗
+                  {link.label + ' ↗\uFE0E'}
                 </a>
               </li>
             ))}

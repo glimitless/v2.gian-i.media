@@ -173,7 +173,7 @@ function renderTextPart(part: TextPartArgs, key: number | string): ReactNode {
   if (part.type === 'external-link') {
     return (
       <a key={key} href={part.href} target="_blank" rel="noopener noreferrer" className={TEXT_LINK}>
-        {part.label} <span aria-hidden="true">↗</span>
+        {part.label} <span aria-hidden="true">{'↗\uFE0E'}</span>
       </a>
     );
   }

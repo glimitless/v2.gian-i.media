@@ -140,8 +140,8 @@ export default function HomePage() {
           <h2 id="selected-works" className={TITLE_HEADING}>
             Selected works
           </h2>
-          <span data-annotate className="a-label text-lmFadedText dark:text-dmFadedText">
-            {String(FEATURED.length).padStart(2, '0')} of {WORK_COUNT} works ·{' '}
+          <span className="a-label text-lmFadedText dark:text-dmFadedText">
+            <span data-annotate>{String(FEATURED.length).padStart(2, '0')} of {WORK_COUNT} works ·{' '}</span>
             <Link href="/archive" className="text-lmPrimary underline decoration-lmFadedText underline-offset-4 hover:text-lmAccentInk dark:text-dmPrimary dark:hover:text-dmAccentInk">
               Browse the archive →
             </Link>

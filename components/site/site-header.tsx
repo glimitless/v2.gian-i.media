@@ -3,7 +3,8 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTheme } from 'next-themes';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
+import { useNavReveal } from '@/components/motion/spec-annotate';
 import ThemeToggle from '@/components/theme/theme-toggle';
 import { CONTACT_LINKS } from './site-footer';
 
@@ -24,6 +25,9 @@ function navLinkClass(active: boolean) {
 export default function SiteHeader() {
   const pathname = usePathname() ?? '';
   const [menuOpen, setMenuOpen] = useState(false);
+  const navRef = useRef<HTMLElement>(null);
+  const menuRef = useRef<HTMLButtonElement>(null);
+  useNavReveal(navRef, menuRef);
 
   return (
     <header className="relative z-50">
@@ -35,7 +39,7 @@ export default function SiteHeader() {
           Gian-I Cambridge
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-8 sm:flex">
+        <nav ref={navRef} aria-label="Main" className="hidden items-center gap-8 sm:flex">
           {NAV.map((item) => {
             const active = item.isActive(pathname);
             return (

@@ -3,6 +3,7 @@ import './globals.css';
 import ThemeProvider from '@/components/theme/theme-provider';
 import SiteHeader from '@/components/site/site-header';
 import SiteFooter from '@/components/site/site-footer';
+import RouteReveal from '@/components/motion/spec-annotate';
 import { SITE_URL } from '@/lib/site-url/site-url';
 
 export const metadata: Metadata = {
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <main id="main" className="flex-1">
               {children}
             </main>
+            <RouteReveal />
             <SiteFooter />
           </div>
         </ThemeProvider>

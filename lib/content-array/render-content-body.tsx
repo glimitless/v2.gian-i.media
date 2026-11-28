@@ -25,12 +25,12 @@ export default function renderContentBody(contentBody: ContentBlockArgs[][]) {
           const media = contentBlocks.filter((block) => block.type === 'media' || block.type === 'pdf');
           const rest = contentBlocks.filter((block) => block.type !== 'media' && block.type !== 'pdf');
           return (
-            <figure key={i} className="flex flex-col gap-3 border-b border-lmMedium pb-8 dark:border-dmMedium">
+            <figure key={i} data-reveal className="flex flex-col gap-3 border-b border-lmMedium pb-8 dark:border-dmMedium">
               <div className="flex flex-col gap-3">
                 {media.map((block, j) => renderContentBlock(block, j))}
               </div>
               <figcaption className="flex flex-col gap-2">
-                <span className="a-label text-lmFadedText dark:text-dmFadedText">FIG. {String(figureNumber).padStart(2, '0')}</span>
+                <span data-annotate className="a-label text-lmFadedText dark:text-dmFadedText">FIG. {String(figureNumber).padStart(2, '0')}</span>
                 {rest.map((block, j) => renderContentBlock(block, j))}
               </figcaption>
             </figure>

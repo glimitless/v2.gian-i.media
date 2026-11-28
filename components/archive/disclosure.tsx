@@ -37,6 +37,7 @@ export default function Disclosure(props: DisclosureProps) {
     // -mx-3/px-3: the row content stays flush with the column, and the open background bleeds 12px (as in the frames).
     // The hairline stays inside the column while closed and spans the bleed when open.
     <div
+      data-reveal
       className={`relative -mx-3 transition-colors duration-(--duration-hover) ease-snap after:absolute after:bottom-0 after:h-px after:bg-lmMedium dark:after:bg-dmMedium ${
         open ? 'bg-lmBgActive after:inset-x-0 dark:bg-dmBgActive' : 'after:inset-x-3'
       }`}
@@ -55,7 +56,7 @@ export default function Disclosure(props: DisclosureProps) {
         >
           {isEntry ? (
             <>
-              <span className={`${META} max-sm:col-start-1 max-sm:row-start-1`}>{props.lead}</span>
+              <span data-annotate className={`${META} max-sm:col-start-1 max-sm:row-start-1`}>{props.lead}</span>
               <span className={`${TITLE} max-sm:col-start-1 max-sm:row-start-2`}>{title}</span>
               {meta && <span className={`${META} max-sm:col-start-1 max-sm:row-start-3`}>{meta}</span>}
               <span aria-hidden="true" className={`${square} max-sm:col-start-2 max-sm:row-span-3 max-sm:row-start-1 max-sm:self-start pb-[0.1rem]`}>
@@ -68,12 +69,12 @@ export default function Disclosure(props: DisclosureProps) {
                 <span className={`inline-block text-[14px] transition-transform duration-(--duration-settle) ease-out ${open ? '-rotate-90' : 'rotate-90'}`}>›</span>
               </span>
               <span className={`min-w-0 flex-1 ${TITLE}`}>{title}</span>
-              {meta && <span className={`${META} shrink-0`}>{meta}</span>}
+              {meta && <span data-annotate className={`${META} shrink-0`}>{meta}</span>}
             </>
           )}
         </button>
       </Heading>
-      <div id={panelId} className={`grid transition-[grid-template-rows] duration-(--duration-settle) ease-out ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
+      <div id={panelId} data-collapsed={open ? undefined : true} className={`grid transition-[grid-template-rows] duration-(--duration-settle) ease-out ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
         <div className="min-h-0 overflow-hidden">
           <div className={isEntry ? 'px-3 pb-5 sm:pl-52' : 'pr-3 pb-5 pl-12.5'}>{children}</div>
         </div>

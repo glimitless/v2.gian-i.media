@@ -41,9 +41,9 @@ export default async function WorkPage({ params }: WorkPageProps){
     <div className="grid grid-cols-[minmax(0,1fr)] gap-12 pt-12 pb-16 sm:grid-cols-12 sm:gap-x-6">
       <div className="flex flex-col gap-6 sm:col-span-9 lg:col-span-4">
         <Breadcrumb items={[{ label: 'Archive', href: '/archive' }, { label: 'Works' }]} />
-        <div className="flex flex-col gap-3 border-b border-lmMedium pb-6 dark:border-dmMedium">
+        <div data-reveal className="flex flex-col gap-3 border-b border-lmMedium pb-6 dark:border-dmMedium">
           <h1 className={PAGE_TITLE}>{archiveIDRecord.title}</h1>
-          <span className={LABEL_FADED}>
+          <span data-annotate className={LABEL_FADED}>
             {formatArchiveDate(archiveIDRecord.date)} · {count} {count === 1 ? 'COLLECTION' : 'COLLECTIONS'}
           </span>
         </div>

@@ -44,14 +44,14 @@ export default function NoteSectionBody({
       {blocks.map((block, i) => {
         const link = blockLinks[i];
         return (
-          <article key={block.id} id={block.id} className="grid scroll-mt-6 gap-6 border-t border-lmPrimary pt-6 lg:grid-cols-10 lg:gap-x-6 dark:border-dmPrimary">
-            <span className="a-label text-lmAccentInk lg:col-span-2 dark:text-dmAccentInk">
+          <article key={block.id} id={block.id} data-reveal className="grid scroll-mt-6 gap-6 border-t border-lmPrimary pt-6 lg:grid-cols-10 lg:gap-x-6 dark:border-dmPrimary">
+            <span data-annotate data-accent="secondary" className="a-label text-lmAccentInk lg:col-span-2 lg:self-start dark:text-dmAccentInk">
               BLOCK {String(i + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
             </span>
             <div className="flex flex-col gap-4 lg:col-span-8">
               <div className="flex flex-col gap-2">
                 <h2 className={TITLE_HEADING}>{link.content.title}</h2>
-                <span className="a-label text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(link.content.date)}</span>
+                <span data-annotate className="a-label text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(link.content.date)}</span>
               </div>
               <div className="flex flex-col gap-4">{renderContentBody(block.items)}</div>
             </div>

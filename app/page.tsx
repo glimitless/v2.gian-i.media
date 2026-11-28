@@ -185,7 +185,7 @@ export default function HomePage() {
       {/* Archive promo */}
       <section data-reveal aria-labelledby="archive-promo" className="mt-24 grid gap-10 border-t border-lmPrimary pt-8 sm:mt-32 lg:grid-cols-12 lg:gap-x-6 dark:border-dmPrimary">
         <div className="flex flex-col gap-5 lg:col-span-5">
-          <span data-annotate className="a-label text-lmAccentInk dark:text-dmAccentInk">FIG. 02 — INDEX</span>
+          <span data-annotate data-accent className="a-label text-lmAccentInk dark:text-dmAccentInk">FIG. 02 — INDEX</span>
           <h2 id="archive-promo" className={TITLE_HEADING}>
             The archive
           </h2>

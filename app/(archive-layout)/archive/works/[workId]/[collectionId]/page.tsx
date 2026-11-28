@@ -56,9 +56,9 @@ export default async function WorkCollectionPage({ params }:WorkCollectionPagePr
         <Breadcrumb items={[{ label: 'Archive', href: '/archive' }, { label: 'Works' }, { label: archiveIDRecord.title, href: `/archive/works/${workId}` }]} />
         <div className="flex flex-col gap-3 border-b border-lmMedium pb-6 dark:border-dmMedium">
           <h1 className={PAGE_TITLE}>{archiveWorkCollectionLink.title}</h1>
-          <span className={`${LABEL_FADED} flex justify-between gap-4`}>
+          <span data-reveal className={`${LABEL_FADED} flex justify-between gap-4`}>
             <span>{archiveWorkCollectionLink.medium}</span>
-            <span>{position}</span>
+            <span data-annotate>{position}</span>
           </span>
         </div>
         <div className="flex flex-col gap-4">{renderContentBody(archiveWorkCollectionContent.content.description)}</div>

@@ -2,7 +2,7 @@
 
 /*
   "Spec annotate" reveal (.design-direction/components/MotionPageLoad). Only clip-path (labels, accent
-   wipes) and the nav underline's transform are animated, always with fill: 'backwards', so every element
+   wipes) and the nav underline's transform are animated, never with a forwards fill, so every element
    ends on its own CSS and the page is static without JS.
   
    Markup contract (server components only add attributes):
@@ -147,11 +147,15 @@ function observeReveal(group: HTMLElement) {
     entered
       .filter((el) => el.hasAttribute('data-accent'))
       .forEach((el, k) => {
-        const wipe = clip(el, ACCENT_START + k * stagger, snap);
+        const delay = ACCENT_START + k * stagger;
+        const wipe = clip(el, delay, snap);
         const { copy, undo } = addInterimCopy(el, el.dataset.accent === 'primary' ? 'primary' : 'secondary');
         undos.push(undo);
         if (el.hasAttribute('data-annotate')) anims.push(typeIn(copy, slot(el)));
-        anims.push(wipe);
+        // The copy retreats behind the wipe edge, so no interim colour sits under the accentInk glyphs.
+        // No fill: a backwards one would override typeIn's clip during the delay.
+        const retreat = copy.animate([{ clipPath: OPEN }, { clipPath: 'inset(0 0 0 100%)' }], { duration: tokens().settle, delay, easing: snap });
+        anims.push(wipe, retreat);
         wipe.finished.then(undo, () => {}); // cancel() rejects; the cleanup undoes then
       });
   };

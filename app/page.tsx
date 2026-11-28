@@ -161,7 +161,7 @@ export default function HomePage() {
                   </Link>
                   <div className="flex flex-col gap-2">
                     <div className="a-label flex flex-wrap justify-between gap-2">
-                      <span data-annotate className="text-lmAccentInk dark:text-dmAccentInk">{work.kicker}</span>
+                      <span data-annotate data-accent className="text-lmAccentInk dark:text-dmAccentInk">{work.kicker}</span>
                       <span className="text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(record.date)}</span>
                     </div>
                     <h3 className="font-text text-[1.5rem] leading-7 font-semibold text-lmPrimary group-hover:text-lmAccentInk dark:text-dmPrimary dark:group-hover:text-dmAccentInk">

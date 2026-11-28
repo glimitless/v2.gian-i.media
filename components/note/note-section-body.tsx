@@ -51,7 +51,7 @@ export default function NoteSectionBody({
             <div className="flex flex-col gap-4 lg:col-span-8">
               <div className="flex flex-col gap-2">
                 <h2 className={TITLE_HEADING}>{link.content.title}</h2>
-                <span data-annotate className="a-label text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(link.content.date)}</span>
+                <span className="a-label text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(link.content.date)}</span>
               </div>
               <div className="flex flex-col gap-4">{renderContentBody(block.items)}</div>
             </div>

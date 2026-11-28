@@ -99,11 +99,14 @@ function addInterimCopy(el: HTMLElement, colour: keyof typeof INTERIM) {
     top: `${er.top - pr.top - parent.clientTop}px`,
     width: `${er.width}px`,
     margin: '0',
-    whiteSpace: 'nowrap',
     pointerEvents: 'none',
   });
-  // An inline span's rect is its content area, so match line-height to keep the baseline.
-  if (getComputedStyle(el).display === 'inline') copy.style.lineHeight = copy.style.height = `${er.height}px`;
+  // An inline span's rect is its content area, so match line-height to keep the baseline. A block label keeps
+  // its own wrapping at er.width, so a two-line heading's copy breaks where the real one does.
+  if (getComputedStyle(el).display === 'inline') {
+    copy.style.lineHeight = copy.style.height = `${er.height}px`;
+    copy.style.whiteSpace = 'nowrap';
+  }
   el.style.position = 'relative'; // positioned + later in DOM order = paints over the copy
   parent.insertBefore(copy, el);
   return {

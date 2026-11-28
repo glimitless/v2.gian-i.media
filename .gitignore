@@ -45,3 +45,4 @@ next-env.d.ts
 /.claude
 /.design-direction
 /graphify-out
+/.playwright-mcp

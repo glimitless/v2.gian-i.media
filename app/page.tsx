@@ -22,7 +22,7 @@ const DISCIPLINES = [
   },
   {
     title: 'Interactive Media',
-    detail: 'A live visualization for the TIME: Unwinding the Spiral exhibition and an Arduino controller prototype for Visualizing Science.',
+    detail: 'A live visualization for the TIME: Unwinding the Spiral exhibition and a controller prototype for Visualizing Science.',
   },
 ];
 

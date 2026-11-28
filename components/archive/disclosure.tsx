@@ -69,7 +69,7 @@ export default function Disclosure(props: DisclosureProps) {
                 <span className={`inline-block text-[14px] transition-transform duration-(--duration-settle) ease-out ${open ? '-rotate-90' : 'rotate-90'}`}>›</span>
               </span>
               <span className={`min-w-0 flex-1 ${TITLE}`}>{title}</span>
-              {meta && <span data-annotate className={`${META} shrink-0`}>{meta}</span>}
+              {meta && <span className={`${META} shrink-0`}>{meta}</span>}
             </>
           )}
         </button>

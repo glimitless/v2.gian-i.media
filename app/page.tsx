@@ -88,7 +88,7 @@ export default function HomePage() {
       {/* 1024+: label in row 1, aside in row 2 directly under it, the h1 block spanning both rows.
           Row 2 is 1fr so the spanning h1 block's height goes only to row 2 and row 1 stays the label's height. */}
       <section data-reveal aria-labelledby="intro" className="grid gap-10 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-6 lg:gap-y-8">
-        <p data-annotate className="a-label text-lmAccentInk lg:col-span-3 dark:text-dmAccentInk">FIG. 00 — INTRO</p>
+        <p data-annotate data-accent className="a-label text-lmAccentInk lg:col-span-3 dark:text-dmAccentInk">FIG. 00 — INTRO</p>
         <div className="flex flex-col gap-8 lg:col-span-9 lg:col-start-4 lg:row-span-2 lg:row-start-1">
           <h1 id="intro" className={DISPLAY_HEADING}>
             I design the brand, the interface, and increasingly the <span data-accent="primary" className="text-lmAccentInk dark:text-dmAccentInk">code</span> behind&nbsp;them.
@@ -100,9 +100,9 @@ export default function HomePage() {
         {/* <640 stacked · 640–1023 labels and portrait side by side · 1024+ the 3-column aside under the label */}
         <aside className="grid gap-6 sm:grid-cols-2 sm:items-end lg:col-span-3 lg:col-start-1 lg:row-start-2 lg:-mt-2 lg:grid-cols-1 lg:items-start lg:self-start">
           <ul className="a-label flex flex-col text-lmSecondary dark:text-dmSecondary">
-            <li data-annotate className="border-t border-lmMedium py-2.5 dark:border-dmMedium">Designer &amp; aspiring<br />software engineer</li>
-            <li data-annotate className="border-t border-lmMedium py-2.5 dark:border-dmMedium">Toronto, Canada</li>
-            <li data-annotate className="border-y border-lmMedium py-2.5 dark:border-dmMedium">OCAD University<br />BDes Graphic Design</li>
+            <li className="border-t border-lmMedium py-2.5 dark:border-dmMedium">Designer &amp; aspiring<br />software engineer</li>
+            <li className="border-t border-lmMedium py-2.5 dark:border-dmMedium">Toronto, Canada</li>
+            <li className="border-y border-lmMedium py-2.5 dark:border-dmMedium">OCAD University<br />BDes Graphic Design</li>
           </ul>
           <figure className="flex w-full flex-col gap-2">
             <Image
@@ -162,7 +162,7 @@ export default function HomePage() {
                   <div className="flex flex-col gap-2">
                     <div className="a-label flex flex-wrap justify-between gap-2">
                       <span data-annotate className="text-lmAccentInk dark:text-dmAccentInk">{work.kicker}</span>
-                      <span data-annotate className="text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(record.date)}</span>
+                      <span className="text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(record.date)}</span>
                     </div>
                     <h3 className="font-text text-[1.5rem] leading-7 font-semibold text-lmPrimary group-hover:text-lmAccentInk dark:text-dmPrimary dark:group-hover:text-dmAccentInk">
                       {record.title}

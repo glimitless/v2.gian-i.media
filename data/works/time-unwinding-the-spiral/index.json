@@ -41,11 +41,11 @@
         "id": "exhibition"
       },
       {
-        "title": "Spiral Treatise",
-        "medium": "Philosophy",
-        "thumbnail": "time-unwinding-the-spiral/spiral-treatise/gc_spiral-treatise-thumbnail.webp",
-        "alt": "Tall plaque titled TIME: Unwinding the Spiral with text about time as a spiral.",
-        "id": "spiral-treatise"
+        "title": "Live Visualization",
+        "medium": "Interactive Installation",
+        "thumbnail": "time-unwinding-the-spiral/live-visualization/gc_spiral-live-vis-thumbnail.webp",
+        "alt": "White controller with delay and modulation gauges in front of a screen showing pink and blue motion trails.",
+        "id": "live-visualization"
       },
       {
         "title": "Spiral Hourglass",
@@ -55,18 +55,18 @@
         "id": "spiral-hourglass"
       },
       {
-        "title": "Live Visualization",
-        "medium": "Interactive Installation",
-        "thumbnail": "time-unwinding-the-spiral/live-visualization/gc_spiral-live-vis-thumbnail.webp",
-        "alt": "White controller with delay and modulation gauges in front of a screen showing pink and blue motion trails.",
-        "id": "live-visualization"
-      },
-      {
         "title": "Visual Research",
         "medium": "Book",
         "thumbnail": "time-unwinding-the-spiral/visual-research/gc_spiral-visual-research-thumbnail.webp",
         "alt": "White spiral-bound book cover titled TIME: Unwinding the Spiral by Gian Cambridge.",
         "id": "visual-research"
+      },
+      {
+        "title": "Spiral Treatise",
+        "medium": "Philosophy",
+        "thumbnail": "time-unwinding-the-spiral/spiral-treatise/gc_spiral-treatise-thumbnail.webp",
+        "alt": "Tall plaque titled TIME: Unwinding the Spiral with text about time as a spiral.",
+        "id": "spiral-treatise"
       }
     ]
   }

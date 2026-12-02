@@ -88,7 +88,7 @@ export default function HomePage() {
       {/* 1024+: label in row 1, aside in row 2 directly under it, the h1 block spanning both rows.
           Row 2 is 1fr so the spanning h1 block's height goes only to row 2 and row 1 stays the label's height. */}
       <section data-reveal aria-labelledby="intro" className="grid gap-10 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-6 lg:gap-y-8">
-        <p data-annotate data-accent className="a-label text-lmAccentInk lg:col-span-3 dark:text-dmAccentInk">FIG. 00 — INTRO</p>
+        <p data-annotate data-accent="secondary" className="a-label text-lmAccentInk lg:col-span-3 dark:text-dmAccentInk">FIG. 00 — INTRO</p>
         <div className="flex flex-col gap-8 lg:col-span-9 lg:col-start-4 lg:row-span-2 lg:row-start-1">
           <h1 id="intro" className={DISPLAY_HEADING}>
             I design the brand, the interface, and increasingly the <span data-accent="primary" className="text-lmAccentInk dark:text-dmAccentInk">code</span> behind&nbsp;them.
@@ -161,7 +161,7 @@ export default function HomePage() {
                   </Link>
                   <div className="flex flex-col gap-2">
                     <div className="a-label flex flex-wrap justify-between gap-2">
-                      <span data-annotate data-accent className="text-lmAccentInk dark:text-dmAccentInk">{work.kicker}</span>
+                      <span data-annotate data-accent="secondary" className="text-lmAccentInk dark:text-dmAccentInk">{work.kicker}</span>
                       <span className="text-lmFadedText dark:text-dmFadedText">{formatArchiveDate(record.date)}</span>
                     </div>
                     <h3 className="font-text text-[1.5rem] leading-7 font-semibold text-lmPrimary group-hover:text-lmAccentInk dark:text-dmPrimary dark:group-hover:text-dmAccentInk">
@@ -185,7 +185,7 @@ export default function HomePage() {
       {/* Archive promo */}
       <section data-reveal aria-labelledby="archive-promo" className="mt-24 grid gap-10 border-t border-lmPrimary pt-8 sm:mt-32 lg:grid-cols-12 lg:gap-x-6 dark:border-dmPrimary">
         <div className="flex flex-col gap-5 lg:col-span-5">
-          <span data-annotate data-accent className="a-label text-lmAccentInk dark:text-dmAccentInk">FIG. 02 — INDEX</span>
+          <span data-annotate data-accent="secondary" className="a-label text-lmAccentInk dark:text-dmAccentInk">FIG. 02 — INDEX</span>
           <h2 id="archive-promo" className={TITLE_HEADING}>
             The archive
           </h2>

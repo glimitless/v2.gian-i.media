@@ -20,14 +20,13 @@ const SKILLS = [
     label: 'Proficient in',
     items: [
       { name: 'Adobe Creative Suite', detail: 'After Effects, Animate, Illustrator, InDesign, Photoshop, Premiere.' },
-      { name: 'Frontend Web Design & Development', detail: 'Figma, HTML, CSS (+ Tailwind CSS), JavaScript (+ TypeScript, React.js, Next.js; intermediate in Node.js backend, Three.js).' },
-      { name: 'Microsoft Office', detail: 'Excel, PowerPoint, Word.' },
+      { name: 'Frontend Web Design & Development', detail: 'Figma, HTML, CSS (+ Tailwind CSS), JavaScript (+ TypeScript, React.js, Next.js).' }
     ],
   },
   {
     label: 'Intermediate in',
     items: [
-      { name: 'Programming & Scripting', detail: 'Python' },
+      { name: 'Backend & Data', detail: 'Node.js, Python (+ Django), SQL' },
       { name: 'AI-Assisted Development', detail: 'Claude Design, Claude Code' },
       { name: '2D and 3D Drafting', detail: 'AutoCAD, Rhino 8' },
       { name: '3D Animation', detail: 'Blender' },

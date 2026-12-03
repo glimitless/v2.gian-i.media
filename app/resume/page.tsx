@@ -26,10 +26,10 @@ const SKILLS = [
   {
     label: 'Intermediate in',
     items: [
-      { name: 'Backend & Data', detail: 'Node.js, Python (+ Django), SQL' },
-      { name: 'AI-Assisted Development', detail: 'Claude Code, Claude Design' },
       { name: '2D & 3D Drafting', detail: 'AutoCAD, Rhino 8' },
       { name: '3D Animation', detail: 'Blender' },
+      { name: 'AI-Assisted Development', detail: 'Claude Code, Claude Design' },
+      { name: 'Backend & Data', detail: 'Node.js, Python (+ Django), SQL' },
       { name: 'Creative Coding', detail: 'Cycling ’74 Max 9, Processing' },
       { name: 'Electronic Prototyping', detail: 'Arduino' },
     ],

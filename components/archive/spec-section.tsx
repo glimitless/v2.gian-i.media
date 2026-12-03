@@ -9,7 +9,7 @@ export default function SpecSection({ index, title, id, children }: { index: num
   const labelId = id ? `${id}-label` : undefined;
   return (
     <section data-reveal aria-labelledby={labelId} className="grid gap-4 border-t border-lmPrimary pt-6 pb-10 lg:grid-cols-10 lg:gap-x-6 dark:border-dmPrimary">
-      <h2 id={labelId} data-annotate data-accent="secondary" className={`${LABEL_ACCENT} lg:col-span-2 lg:self-start`}>
+      <h2 id={labelId} data-annotate data-accent="secondary" className={`${LABEL_ACCENT} lg:col-span-2 lg:max-w-45 lg:self-start`}>
         § {String(index).padStart(2, '0')} — {title}
       </h2>
       <div className="min-w-0 lg:col-span-8">{children}</div>

@@ -102,7 +102,7 @@ export default function ResumePage() {
             <ResumeEntries section={work} />
           </SpecSection>
 
-          <SpecSection id="skills" index={4} title="Skills and abilities">
+          <SpecSection id="skills" index={4} title="Skills & abilities">
             <div className="grid gap-8 sm:grid-cols-2 sm:gap-x-6">
               {SKILLS.map((group) => (
                 <div key={group.label} className="flex flex-col">

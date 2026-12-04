@@ -106,7 +106,7 @@ export default function HomePage() {
           </ul>
           <figure className="flex w-full flex-col gap-2">
             <Image
-              src={mediaURL('landing-page/gc_profile-pic.webp', 'image')}
+              src="/gc_profile-pic.webp"
               alt="Portrait of Gian-I Cambridge"
               width={1400}
               height={1400}

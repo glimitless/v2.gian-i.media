@@ -1,0 +1,5 @@
+# Folders with no index page of their own go back to the archive.
+/archive/works   /archive  301
+/archive/works/  /archive  301
+/archive/notes   /archive  301
+/archive/notes/  /archive  301

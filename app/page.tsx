@@ -190,7 +190,7 @@ export default function HomePage() {
             The archive
           </h2>
           <p className="text-body text-lmSecondary max-w-160 dark:text-dmSecondary">
-            {plural(WORK_COUNT, 'work')} and {plural(NOTE_COUNT, 'note')} in one place: client projects, experiments and the thinking behind them. Filter by medium, tool or keyword.
+            {plural(WORK_COUNT, 'work')} and {plural(NOTE_COUNT, 'note')} in one place: client work, personal experiments and the thinking behind them. Filter by medium, tool or keyword.
           </p>
           <Link href="/archive" className={`${BUTTON_PRIMARY} w-fit`}>
             Browse the archive

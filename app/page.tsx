@@ -3,7 +3,7 @@ import Image from 'next/image';
 import mediaURL from '@/lib/media-url/media-url';
 import { formatArchiveDate } from '@/components/archive/format-archive-date';
 import { ARCHIVE_ITEMS, ARCHIVE_ITEMS_BY_ID } from '@/components/archive/archive-items';
-import { BUTTON_PRIMARY, DISPLAY_HEADING, TITLE_HEADING } from '@/lib/ui/classes';
+import { BUTTON_PRIMARY, DISPLAY_HEADING, TEXT_LINK_FADED, TITLE_HEADING } from '@/lib/ui/classes';
 import archiveWorkIDsJson from '@/data/works/archive-work-ids.json';
 
 const WORK_COUNT = ARCHIVE_ITEMS.filter((item) => item.type === 'works').length;
@@ -102,7 +102,10 @@ export default function HomePage() {
           <ul className="a-label flex flex-col text-lmSecondary dark:text-dmSecondary">
             <li className="border-t border-lmMedium py-2.5 dark:border-dmMedium">Designer &amp; aspiring<br />software engineer</li>
             <li className="border-t border-lmMedium py-2.5 dark:border-dmMedium">Toronto, Canada</li>
-            <li className="border-y border-lmMedium py-2.5 dark:border-dmMedium">OCAD University<br />BDes Graphic Design</li>
+            <li className="border-t border-lmMedium py-2.5 dark:border-dmMedium">OCAD University<br />BDes Graphic Design</li>
+            <li className="border-y border-lmMedium dark:border-dmMedium">
+              <a href="mailto:hey@gian-i.media" className={TEXT_LINK_FADED}>hey@gian-i.media ↗︎</a>
+            </li>
           </ul>
           <figure className="flex w-full flex-col gap-2">
             <Image

@@ -21,6 +21,10 @@ export const LABEL_ACCENT = 'a-label text-lmAccentInk dark:text-dmAccentInk';
 export const TEXT_LINK =
   'text-lmPrimary underline decoration-lmFadedText decoration-1 underline-offset-4 transition-[text-decoration-thickness,color] duration-(--duration-hover) ease-snap hover:text-lmAccentInk hover:decoration-2 dark:text-dmPrimary dark:decoration-dmFadedText dark:hover:text-dmAccentInk';
 
+/** a-label link in secondary with a fadedUnderline underline. Hover (≥640px only): accentInk, 2px fadedText underline. */
+export const TEXT_LINK_FADED =
+  'a-label inline-flex items-center min-h-11 text-lmSecondary underline decoration-1 underline-offset-4 decoration-lmFadedUnderline transition-[text-decoration-thickness,color] duration-(--duration-hover) ease-snap sm:hover:text-lmAccentInk sm:hover:decoration-2 sm:hover:decoration-lmFadedText dark:text-dmSecondary dark:decoration-dmFadedUnderline dark:sm:hover:text-dmAccentInk dark:sm:hover:decoration-dmFadedText';
+
 /** Breadcrumb / back link set in a-label. */
 export const BACK_LINK =
   'a-label w-fit text-lmSecondary underline decoration-lmFadedText underline-offset-4 hover:text-lmAccentInk dark:text-dmSecondary dark:hover:text-dmAccentInk';

@@ -81,7 +81,7 @@ export default function ResumePage() {
           <h1 className={DISPLAY_HEADING}>Resume</h1>
           <div className="flex flex-col gap-2 sm:items-end">
             <p className={LABEL_FADED}>Gian-I Cambridge</p>
-            <a href={mediaURL('resume/gc_resume_dec-2026-2.pdf', 'pdf', true)} download={true} className={`a-label ${TEXT_LINK}`}>
+            <a href={mediaURL('resume/gc_resume_dec-2026-3.pdf', 'pdf', true)} download={true} className={`a-label ${TEXT_LINK}`}>
               Download the PDF version ↓
             </a>
           </div>

@@ -81,7 +81,7 @@ export default function ResumePage() {
           <h1 className={DISPLAY_HEADING}>Resume</h1>
           <div className="flex flex-col gap-2 sm:items-end">
             <p className={LABEL_FADED}>Gian-I Cambridge</p>
-            <a href={mediaURL('resume/gc_resume_dec-2026-5.pdf', 'pdf', true)} download={true} className={`a-label ${TEXT_LINK}`}>
+            <a href={mediaURL('resume/gc_resume_dec-2026-6.pdf', 'pdf', true)} download={true} className={`a-label ${TEXT_LINK}`}>
               Download the PDF version ↓
             </a>
           </div>
@@ -90,7 +90,7 @@ export default function ResumePage() {
         <div>
           <SpecSection id="objective" index={1} title="Objective">
             <p className="font-text text-subtitle font-medium text-lmPrimary dark:text-dmPrimary">
-              Designer and aspiring software engineer, carrying a graphic design practice into websites, interfaces, and interactive systems. Translates complex concepts into clear, human-centered visual systems and software, enhancing everyday interactions and improving understanding of science and technology.
+              Designer and aspiring software engineer who cares as much about how an experience feels as how it gets built. Combines graphic design training with <span className="whitespace-nowrap">self-taught</span> engineering to turn ideas into useful websites and interfaces.
             </p>
           </SpecSection>
 

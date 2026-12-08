@@ -90,7 +90,7 @@ export default function ResumePage() {
         <div>
           <SpecSection id="objective" index={1} title="Objective">
             <p className="font-text text-subtitle font-medium text-lmPrimary dark:text-dmPrimary">
-              Designer and aspiring software engineer who cares as much about how an experience feels as how it works. Combines graphic design training with <span className="whitespace-nowrap">self-taught</span> engineering to turn ideas into beautiful, useful websites and apps.
+              Designer and aspiring software engineer who cares as much about how an experience feels as how it works. Combines graphic design training with <span className="whitespace-nowrap">self-taught</span> engineering to turn ideas into beautiful, useful products.
             </p>
           </SpecSection>
 

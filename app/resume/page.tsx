@@ -20,18 +20,14 @@ const SKILLS = [
     label: 'Proficient in',
     items: [
       { name: 'Adobe Creative Suite', detail: 'After Effects, Animate, Illustrator, InDesign, Photoshop, Premiere.' },
-      { name: 'Frontend Web Design & Development', detail: 'Figma, HTML, CSS (+ Tailwind CSS), JavaScript (+ TypeScript, React.js, Next.js).' }
+      { name: 'Full-Stack Design & Development', detail: 'Figma, HTML, CSS (+ Tailwind CSS), JavaScript (+ TypeScript, React.js, Next.js), Python (+ FastAPI), SQL.' }
     ],
   },
   {
     label: 'Intermediate in',
     items: [
-      { name: '2D & 3D Drafting', detail: 'AutoCAD, Rhino 8' },
-      { name: '3D Animation', detail: 'Blender' },
-      { name: 'AI-Assisted Development', detail: 'Claude Code, Claude Design' },
-      { name: 'Backend & Data', detail: 'Node.js, Python (+ Django), SQL' },
-      { name: 'Creative Coding', detail: 'Cycling ’74 Max 9, Processing' },
-      { name: 'Electronic Prototyping', detail: 'Arduino' },
+      { name: '2D & 3D Drafting', detail: 'AutoCAD, Blender, Rhino 8' },
+      { name: 'Agentic AI Workflows', detail: 'Claude, Higgsfield' }
     ],
   },
 ];
@@ -81,7 +77,7 @@ export default function ResumePage() {
           <h1 className={DISPLAY_HEADING}>Resume</h1>
           <div className="flex flex-col gap-2 sm:items-end">
             <p className={LABEL_FADED}>Gian-I Cambridge</p>
-            <a href={mediaURL('resume/gc_resume_dec-2026-6.pdf', 'pdf', true)} download={true} className={`a-label ${TEXT_LINK}`}>
+            <a href={mediaURL('resume/gc_resume_dec-7.pdf', 'pdf', true)} download={true} className={`a-label ${TEXT_LINK}`}>
               Download the PDF version ↓
             </a>
           </div>
